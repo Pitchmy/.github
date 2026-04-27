@@ -30,6 +30,7 @@ type: autopitch will some questions to you. Please answer it(you can skip all of
 
 > 2. Iteration count
 type: d
+```
 
 ## Check the Result
 1. Read the result in your terminal.
