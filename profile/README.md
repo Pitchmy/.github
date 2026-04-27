@@ -39,7 +39,7 @@ type: d
 ## Add Personas
 By default, no actual persona is registered, so the accuracy isn’t very good.
 
-To add a Mentor Persona: [agent-mentor-persona](https://github.com/Pitchmy/agent-mentor-persona)
-To add a User Persona: [agent-user-persona](https://github.com/Pitchmy/agent-user-persona)
+- To add a Mentor Persona: [agent-mentor-persona](https://github.com/Pitchmy/agent-mentor-persona)
+- To add a User Persona: [agent-user-persona](https://github.com/Pitchmy/agent-user-persona)
 
 For either one, just ask Claude, “I want to add a Persona,” and Claude will show you how.
